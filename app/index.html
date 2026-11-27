@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSleuth — Real Black Friday &amp; Cyber Monday Deals, Checked Today</title>
+<meta name="description" content="DealSleuth lists real Black Friday and Cyber Monday deals checked on Friday 27 November 2026, with the store, sale price, usual price, discount and a verdict on whether each is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Black Friday · 27 Nov 2026 · Cyber Monday 30 Nov</p>
+    <h1>Deal<span class="accent">Sleuth</span></h1>
+    <p class="tagline">Real Black Friday and Cyber Monday deals, checked deal by deal on
+    Friday 27 November 2026. Every card shows the store, the sale price, the
+    usual price, the discount, when it was checked, where the price was read —
+    and an honest verdict on whether it is really a deal.</p>
+    <ul class="stats">
+      <li><strong id="stat-deals">–</strong> deals</li>
+      <li><strong id="stat-stores">–</strong> stores</li>
+      <li><strong id="stat-newlows">–</strong> new lows</li>
+      <li><strong id="stat-maxoff">–</strong> biggest cut</li>
+    </ul>
+    <p class="checked-line" id="checked-line">Prices verified on Black Friday, 27 November 2026.</p>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter deals">
+    <div class="controls-row">
+      <label class="field grow">Search deals
+        <input type="search" id="search" placeholder="Try “airpods”, “TV”, “Dyson”… " autocomplete="off">
+      </label>
+      <label class="field">Store
+        <select id="store-filter">
+          <option value="All">All stores</option>
+        </select>
+      </label>
+      <label class="field">Minimum discount
+        <select id="discount-filter">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="field">Sort by
+        <select id="sort">
+          <option value="best">Best deals first</option>
+          <option value="discount">Biggest discount</option>
+          <option value="saving">Biggest saving</option>
+          <option value="price">Lowest price</option>
+        </select>
+      </label>
+      <button type="button" class="clear-btn" id="clear-filters">Clear filters</button>
+    </div>
+    <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+  </section>
+
+  <p class="result-count" id="result-count" aria-live="polite"></p>
+  <div class="grid" id="deal-grid"></div>
+  <noscript><p>DealSleuth needs JavaScript to filter and sort the deals. The deals
+  themselves are listed in deals.js in this site’s own files.</p></noscript>
+</main>
+
+<footer>
+  <h2>How to read a verdict</h2>
+  <div class="legend">
+    <span class="verdict verdict-new-low">NEW LOW</span>
+    <span class="verdict verdict-strong">STRONG DEAL</span>
+    <span class="verdict verdict-routine">ROUTINE SALE</span>
+  </div>
+  <p><strong>New low</strong> — the lowest price the source has seen for this product.
+  <strong>Strong deal</strong> — a deep, genuine cut from the usual price.
+  <strong>Routine sale</strong> — a small cut, or a first discount on a brand-new
+  product; worth knowing about, but not a bargain by itself.</p>
+  <h2>How the prices were checked</h2>
+  <p>Each deal was read in a deals source that names the store, on Black Friday,
+  27 November 2026, and the source and its own check date are shown on the card.
+  Prices move during Black Friday — always confirm the price on the store page
+  before you buy. Store links open the store’s search for the exact product.
+  Deals that could not be verified with a specific price at a named store were
+  left out; the list is in deals.js.</p>
+  <p>DealSleuth is an independent deal finder. Store and product names belong to
+  their owners; prices are shown in the currency the store charges.</p>
+</footer>
+</body>
+</html>
